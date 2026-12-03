@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=ANSHUL&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=developer&descSize=18&descAlignY=62" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7AA2F7&center=true&vCenter=true&random=false&width=640&lines=Hi%2C+I+code+%F0%9F%91%8B;Python+%C2%B7+FastAPI+%C2%B7+vanilla+JS;I+ship+desktop+apps+for+Windows;local-first%3A+everything+runs+on+your+PC" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7AA2F7&center=true&vCenter=true&random=false&width=640&lines=Hi%2C+I+code+%F0%9F%91%8B;Python+%C2%B7+FastAPI+%C2%B7+vanilla+JS;React+%C2%B7+TypeScript+%C2%B7+C%2B%2B;always+building+something+new" alt="typing" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## ⚙️ What I work with
 
-<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,git,githubactions,windows,vscode&perline=9" /></a></p>
+<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,c,cpp,html,css,git,githubactions,windows,vscode,nodejs&perline=7" /></a></p>
 
 ## 📊 GitHub stats
 
