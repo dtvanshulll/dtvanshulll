@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm ANSHUL</h1>
 <h3 align="center">Building StoryClip — turn long videos into ordered, subtitled series on YouTube</h3>
 
-- 🔭 I'm currently working on **[StoryClip](https://github.com/dtvanshulll/storyclip)** — split long story videos into parts, subtitle them, and upload as a series
-- 🌱 I build desktop apps with **Python · FastAPI · vanilla JS** and ship Windows installers
-- 💬 Ask me about **video pipelines, ffmpeg, YouTube APIs, and local-first tools**
-- ⚡ Everything I ship runs on your PC — nothing leaves it
 
 <h3 align="left">Connect with me:</h3>
 <p><a href="https://t.me/dtvanshul" target="blank"><img align="center" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram"/></a></p>
