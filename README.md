@@ -16,17 +16,17 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dtvanshulll&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0,1a1b27,1a1b27&count_private=true" alt="stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=dtvanshulll&theme=tokyonight&hide_border=true&bg_color=1a1b27&locale=en" alt="streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dtvanshulll&theme=tokyonight" alt="profile details" width="100%" />
 </p>
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dtvanshulll&theme=tokyo-night&hide_border=true&bg_color=1a1b27&area=true&point=bb9af7&area_color=7aa2f7" alt="activity graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dtvanshulll&theme=tokyonight" alt="stats" width="32%" />
+  <img height="150" src="https://streak-stats.demolab.com?user=dtvanshulll&theme=tokyonight&hide_border=true&bg_color=1a1b27&locale=en" alt="streak" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dtvanshulll&theme=tokyonight" alt="productive time" width="32%" />
 </p>
-
-## 🏆 Trophies
-
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=dtvanshulll&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" alt="trophies" /></p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dtvanshulll&theme=tokyonight" alt="repos per language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dtvanshulll&theme=tokyonight" alt="most commit language" width="49%" />
+</p>
 
 ## 🐍 The snake eats my contributions
 
