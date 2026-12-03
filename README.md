@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=ANSHUL&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=developer%20·%20builder%20of%20local-first%20tools&descSize=18&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=ANSHUL&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=developer&descSize=18&descAlignY=62" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=7AA2F7&center=true&vCenter=true&random=false&width=640&lines=Hi%2C+I+code+%F0%9F%91%8B;Python+%C2%B7+FastAPI+%C2%B7+vanilla+JS;I+ship+desktop+apps+for+Windows;local-first%3A+everything+runs+on+your+PC" alt="typing" />
