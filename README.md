@@ -11,7 +11,7 @@
 
 ## ⚙️ What I work with
 
-<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,git,githubactions,py,windows,vscode&perline=10" /></a></p>
+<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,git,githubactions,windows,vscode&perline=9" /></a></p>
 
 ## 📊 GitHub stats
 
