@@ -1,0 +1,121 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Plan {
+  FREE
+  STANDARD
+  PREMIUM
+}
+enum Role {
+  USER
+  ADMIN
+}
+enum TitleType {
+  MOVIE
+  SERIES
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String
+  role      Role     @default(USER)
+  plan      Plan     @default(FREE)
+  stripeCustomerId String? @unique
+  createdAt DateTime @default(now())
+  progress  WatchProgress[]
+  list      ListItem[]
+}
+
+model Title {
+  id        String    @id @default(cuid())
+  slug      String    @unique
+  name      String
+  type      TitleType
+  year      Int
+  rating    String
+  minutes   Int?
+  synopsis  String
+  poster    String
+  backdrop  String
+  minPlan   Plan      @default(FREE)
+  featured  Boolean   @default(false)
+  published Boolean   @default(false)
+  createdAt DateTime  @default(now())
+  genres    TitleGenre[]
+  episodes  Episode[]
+  assets    VideoAsset[]
+  progress  WatchProgress[]
+  listItems ListItem[]
+  @@index([published, createdAt])
+}
+
+model Genre {
+  id     String       @id @default(cuid())
+  name   String       @unique
+  titles TitleGenre[]
+}
+
+model TitleGenre {
+  titleId String
+  genreId String
+  title   Title  @relation(fields: [titleId], references: [id], onDelete: Cascade)
+  genre   Genre  @relation(fields: [genreId], references: [id])
+
+  @@id([titleId, genreId])
+}
+
+model Episode {
+  id      String @id @default(cuid())
+  titleId String
+  season  Int
+  number  Int
+  name    String
+  minutes Int
+  title   Title  @relation(fields: [titleId], references: [id], onDelete: Cascade)
+
+  @@unique([titleId, season, number])
+}
+
+model VideoAsset {
+  id         String  @id @default(cuid())
+  titleId    String
+  episodeId  String?
+  playbackId String?
+  status     String  @default("processing")
+  duration   Int?
+  title      Title   @relation(fields: [titleId], references: [id], onDelete: Cascade)
+}
+
+model WatchProgress {
+  userId    String
+  titleId   String
+  seconds   Int
+  duration  Int
+  updatedAt DateTime @updatedAt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title     Title    @relation(fields: [titleId], references: [id], onDelete: Cascade)
+
+  @@id([userId, titleId])
+  @@index([userId, updatedAt])
+}
+
+model ListItem {
+  userId    String
+  titleId   String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title     Title    @relation(fields: [titleId], references: [id], onDelete: Cascade)
+
+  @@id([userId, titleId])
+}
+
+model StripeEvent {
+  id          String   @id
+  processedAt DateTime @default(now())
+}
