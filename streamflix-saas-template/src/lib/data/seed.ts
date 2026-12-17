@@ -1,13 +1,14 @@
 import type { Title, User } from "../types";
 
-const img = (seed: string, w: number, h: number) => `https://picsum.photos/seed/${seed}/${w}/${h}`;
+/** Local generated art (src/app/art). Swap for real CDN URLs. */
+const img = (seed: string, kind: "poster" | "backdrop") => `/art/${seed}~${kind}.svg`;
 
 function t(p: Partial<Title> & Pick<Title, "id" | "name" | "genres">): Title {
   return {
     slug: p.id, type: "movie", year: 2024, rating: "PG-13", minutes: 110,
     synopsis: "A gripping story of ambition, loyalty and the cost of both. Placeholder synopsis — replace with your catalog.",
     cast: ["Alex Rivera", "Jordan Lee", "Sam Okafor"], minPlan: "free", published: true,
-    poster: img(p.id, 400, 600), backdrop: img(p.id + "-bg", 1600, 900), ...p,
+    poster: img(p.id, "poster"), backdrop: img(p.id, "backdrop"), ...p,
   };
 }
 
