@@ -4,7 +4,8 @@ Single list of where every UI building block comes from. Add a row whenever you 
 
 | Component(s) | Source | How obtained |
 |---|---|---|
-| Button, Card, Badge, Input, Label, Textarea, Skeleton, Separator, Avatar, Progress, Tabs, Switch, Tooltip, DropdownMenu, Dialog, Sheet, Select, Table, Command, Sonner | **shadcn/ui** pattern over **Radix UI** / **cmdk** / **sonner** | Hand-written to match shadcn "new-york" in `src/components/ui/` (registry host was not reachable from the build sandbox) |
+| Button, Card, Badge, Input, Label, Textarea, Skeleton, Separator, Avatar, Progress, Tabs, Switch, Tooltip, DropdownMenu, Dialog, Sheet, Select, Table, Command, Sonner | **shadcn/ui** pattern over **Radix UI** / **cmdk** / **sonner** | Hand-written to match shadcn "new-york" in `src/components/ui/` (first pass, before the registry host was allowed) |
+| Accordion, Alert, Popover, ScrollArea, HoverCard, Toggle, ToggleGroup, Breadcrumb, Pagination | **shadcn/ui** (official registry) | Installed with `npx shadcn@latest add …` (host `ui.shadcn.com` allowed in the environment); available for use, not yet wired into pages |
 | Carousel | shadcn pattern over **Embla** | `src/components/ui/carousel.tsx` |
 | Marquee, ShimmerButton, NumberTicker, BlurFade, GlowCard | **Magic UI**-style | authored locally in `src/components/magic/` using `motion` + CSS keyframes |
 | Spotlight | **Aceternity UI**-style | `src/components/magic/spotlight.tsx` (CSS only) |
