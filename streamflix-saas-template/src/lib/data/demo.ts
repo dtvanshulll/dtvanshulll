@@ -47,7 +47,6 @@ export function createDemoProvider(): DataProvider {
     stats() {
       const paid = users.filter((u) => u.plan !== "free");
       return {
-        subscribers: paid.length,
         mrr: paid.reduce((s, u) => s + PLANS[u.plan].price, 0),
         titles: titles.length,
         published: titles.filter((x) => x.published).length,

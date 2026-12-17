@@ -13,5 +13,5 @@ export interface DataProvider {
   getList(userId: string): string[];
   toggleList(userId: string, titleId: string): boolean;
   setPublished(titleId: string, published: boolean): Title | null;
-  stats(): { subscribers: number; mrr: number; titles: number; published: number };
+  stats(): { mrr: number; titles: number; published: number };
 }
