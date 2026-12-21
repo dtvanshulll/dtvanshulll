@@ -19,8 +19,8 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,nodejs,php,html,css,c,cpp,git,githubactions,windows,vscode&perline=8&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,nodejs,php,html,css,c,cpp,git,githubactions,windows,vscode&perline=8&theme=light" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Creact%2Cts%2Cjs%2Cnodejs%2Cphp%2Chtml%2Ccss%2Cc%2Ccpp%2Cgit%2Cgithubactions%2Cwindows%2Cvscode&perline=8&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cfastapi%2Creact%2Cts%2Cjs%2Cnodejs%2Cphp%2Chtml%2Ccss%2Cc%2Ccpp%2Cgit%2Cgithubactions%2Cwindows%2Cvscode&perline=8&theme=light" />
       <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,nodejs,php,html,css,c,cpp,git,githubactions,windows,vscode&perline=8&theme=light" alt="Python, FastAPI, React, TypeScript, JavaScript, Node.js, PHP, HTML, CSS, C, C++, Git, GitHub Actions, Windows, VS Code" />
     </picture>
   </a>
