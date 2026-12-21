@@ -54,8 +54,6 @@
       100% { opacity: 0; }
     }
 
-    .caret { animation: blink 1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
 
     .wave { animation: wave 2.4s ease-in-out 0.9s 3; transform-origin: 70% 80%; transform-box: fill-box; }
     @keyframes wave { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(18deg); } 75% { transform: rotate(-10deg); } }
@@ -65,7 +63,7 @@
     @keyframes spin { to { transform: rotate(360deg); } }
 
     @media (prefers-reduced-motion: reduce) {
-      .blobA, .blobB, .orbit, .orbit2, .caret, .wave { animation: none; }
+      .blobA, .blobB, .orbit, .orbit2, .wave { animation: none; }
       .name-stroke { animation: none; stroke-dashoffset: 0; }
       .name-fill, .hello, .chips { animation: none; opacity: 1; }
       .line { animation: none; }
@@ -97,7 +95,7 @@
   <text x="68" y="178" class="sans name-fill" font-size="104" font-weight="800" letter-spacing="2" fill="url(#name)">Anshul</text>
 
   <g class="mono" font-size="20" fill="#e8e3f0">
-    <text x="72" y="228"><tspan fill="#f5a524">&gt;</tspan> <tspan class="caret" fill="#f5a524">▍</tspan></text>
+    <text x="72" y="228" fill="#f5a524">&gt;</text>
     <text x="100" y="228" class="line l1">I build tools so I can stop doing things by hand.</text>
     <text x="100" y="228" class="line l2">Telegram bots, CLIs and UI libraries. Mostly on purpose.</text>
     <text x="100" y="228" class="line l3">Everything I ship is v0.2.0. Coincidence? Totally.</text>

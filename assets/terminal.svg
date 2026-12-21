@@ -2,14 +2,15 @@
   <title>whoami</title>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
-        .c0 { animation: wipe0 0.36s steps(8) 0.60s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe0 { to { transform: scaleX(0); } }
-    .c1 { animation: wipe1 0.35s steps(6) 1.21s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe1 { to { transform: scaleX(0); } }
-    .c2 { animation: wipe2 0.67s steps(15) 2.26s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe2 { to { transform: scaleX(0); } }
-    .c3 { animation: wipe3 0.35s steps(6) 3.18s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe3 { to { transform: scaleX(0); } }
-    .c4 { animation: wipe4 0.58s steps(13) 4.23s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe4 { to { transform: scaleX(0); } }
-    .c5 { animation: wipe5 0.35s steps(6) 5.07s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe5 { to { transform: scaleX(0); } }
-    .c6 { animation: wipe6 1.48s steps(33) 6.12s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe6 { to { transform: scaleX(0); } }
-    .c7 { animation: wipe7 0.35s steps(6) 7.85s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe7 { to { transform: scaleX(0); } }
+        .c0 { animation: wipe0 0.36s steps(8) 0.60s forwards, gone 0.05s linear 0.96s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe0 { to { transform: scaleX(0); } }
+    .c1 { animation: wipe1 0.35s steps(6) 1.21s forwards, gone 0.05s linear 1.56s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe1 { to { transform: scaleX(0); } }
+    .c2 { animation: wipe2 0.67s steps(15) 2.26s forwards, gone 0.05s linear 2.93s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe2 { to { transform: scaleX(0); } }
+    .c3 { animation: wipe3 0.35s steps(6) 3.18s forwards, gone 0.05s linear 3.53s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe3 { to { transform: scaleX(0); } }
+    .c4 { animation: wipe4 0.58s steps(13) 4.23s forwards, gone 0.05s linear 4.82s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe4 { to { transform: scaleX(0); } }
+    .c5 { animation: wipe5 0.35s steps(6) 5.07s forwards, gone 0.05s linear 5.42s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe5 { to { transform: scaleX(0); } }
+    .c6 { animation: wipe6 1.48s steps(33) 6.12s forwards, gone 0.05s linear 7.60s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe6 { to { transform: scaleX(0); } }
+    .c7 { animation: wipe7 0.35s steps(6) 7.85s forwards, gone 0.05s linear 8.20s forwards; transform-box: fill-box; transform-origin: right center; }@keyframes wipe7 { to { transform: scaleX(0); } }
+    @keyframes gone { to { opacity: 0; } }
     .cursor { animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
     .scan { animation: scan 6s linear infinite; }
