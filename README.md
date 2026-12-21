@@ -12,6 +12,4 @@
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,nodejs,php,html,css,c,cpp,git,githubactions,windows,vscode&perline=8" alt="Python, FastAPI, React, TypeScript, JavaScript, Node.js, PHP, HTML, CSS, C, C++, Git, GitHub Actions, Windows, VS Code" /></a>
 </p>
 
-<p align="center"><sub>Plus aiogram and Telethon for the Telegram side, and a lot of patient AI agents for the rest.</sub></p>
-
 <img src="./assets/footer.svg" alt="You scrolled all the way down. Bold. Go open a repo." width="100%" />
