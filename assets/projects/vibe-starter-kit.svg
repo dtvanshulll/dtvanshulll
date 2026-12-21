@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-label="Vibe Starter Kit: Type /vibe-setup and your AI starts the project properly. Commands, rules, stacks and prompts.">
+  <title>Vibe Starter Kit</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121119"/><stop offset="1" stop-color="#0c0b10"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#34d399" stop-opacity="0.35"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="580" height="210" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
+    .in { opacity: 0; animation: in 0.7s ease-out 2.4s forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .border { stroke-dasharray: 220 1400; animation: run 6s linear 2.4s infinite; }
+    @keyframes run { to { stroke-dashoffset: -1620; } }
+    .sweep { animation: sweep 5s ease-in-out 4.4s infinite; }
+    @keyframes sweep { 0% { transform: translateX(-260px); } 40%, 100% { transform: translateX(640px); } }
+    .glow { animation: breathe 4s ease-in-out infinite alternate; }
+    @keyframes breathe { from { opacity: 0.6; } to { opacity: 1; } }
+    .float { animation: float 3.2s ease-in-out infinite alternate; }
+    @keyframes float { from { transform: translateY(-3px); } to { transform: translateY(3px); } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .in { animation: none; opacity: 1; }
+      .border, .sweep, .glow, .float, .blink { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="580" height="210" fill="url(#bg)"/>
+    <ellipse class="glow" cx="510" cy="40" rx="190" ry="130" fill="url(#glow)"/>
+    <rect class="sweep" x="0" y="0" width="200" height="210" fill="url(#shine)"/>
+  </g>
+  <rect x="1" y="1" width="578" height="208" rx="17" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+  <rect class="border" x="1" y="1" width="578" height="208" rx="17" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+  <g class="in">
+    <g transform="translate(488 26)"><g class="float"><rect x="6" y="10" width="48" height="40" rx="6" fill="none" stroke="#34d399" stroke-width="3"/><path d="M16 24 L24 30 L16 36" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect class="blink" x="28" y="34" width="12" height="3" fill="#34d399"/></g></g>
+    <text x="28" y="56" class="sans" font-size="28" font-weight="700" fill="#f2eef8">Vibe Starter Kit</text>
+    <rect x="28" y="70" width="81" height="22" rx="11" fill="#ffffff" fill-opacity="0.06"/>
+    <text x="69" y="85" text-anchor="middle" class="mono" font-size="12" fill="#a8a2b6">template</text>
+    <text class="sans" font-size="16" fill="#c9c4d6"><tspan x="28" y="122">Type /vibe-setup and your AI starts the project</tspan><tspan x="28" y="144">properly. Commands, rules, stacks and prompts.</tspan></text>
+    <g class="sans" font-size="13" font-weight="600"><rect x="28" y="160" width="73" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/><text x="65" y="178" text-anchor="middle" fill="#34d399">Skills</text><rect x="111.19999999999999" y="160" width="81" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/><text x="152" y="178" text-anchor="middle" fill="#34d399">Prompts</text><rect x="202.59999999999997" y="160" width="73" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/><text x="239" y="178" text-anchor="middle" fill="#34d399">Agents</text></g>
+  </g>
+</svg>

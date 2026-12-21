@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Anshul. Builds Telegram tools, UI libraries and AI coding kits.">
+  <title>Anshul</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="1" stop-color="#16121c"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="0.5" stop-color="#f5a524"/>
+      <stop offset="1" stop-color="#ff7a45"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5a524" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f5a524" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9b6bff" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#9b6bff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
+
+    .blobA { animation: driftA 14s ease-in-out infinite alternate; }
+    .blobB { animation: driftB 18s ease-in-out infinite alternate; }
+    @keyframes driftA { from { transform: translate(0, 0); } to { transform: translate(180px, 40px); } }
+    @keyframes driftB { from { transform: translate(0, 0); } to { transform: translate(-220px, -30px); } }
+
+    .name-stroke { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.2s ease-out forwards; }
+    .name-fill { opacity: 0; animation: fill 0.8s ease-out 1.6s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes fill { to { opacity: 1; } }
+
+    .hello { opacity: 0; animation: rise 0.7s ease-out 0.2s forwards; }
+    .chips { opacity: 0; animation: rise 0.7s ease-out 2.2s forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .line { opacity: 0; animation: cycle 20s linear infinite; }
+    .l1 { animation-delay: 2.4s; }
+    .l2 { animation-delay: 7.4s; }
+    .l3 { animation-delay: 12.4s; }
+    .l4 { animation-delay: 17.4s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(8px); }
+      3% { opacity: 1; transform: translateY(0); }
+      22% { opacity: 1; transform: translateY(0); }
+      25% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; }
+    }
+
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .wave { animation: wave 2.4s ease-in-out 0.9s 3; transform-origin: 70% 80%; transform-box: fill-box; }
+    @keyframes wave { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(18deg); } 75% { transform: rotate(-10deg); } }
+
+    .orbit { transform-origin: 1010px 160px; animation: spin 16s linear infinite; }
+    .orbit2 { transform-origin: 1010px 160px; animation: spin 26s linear infinite reverse; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .blobA, .blobB, .orbit, .orbit2, .caret, .wave { animation: none; }
+      .name-stroke { animation: none; stroke-dashoffset: 0; }
+      .name-fill, .hello, .chips { animation: none; opacity: 1; }
+      .line { animation: none; }
+      .l1 { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <ellipse class="blobA" cx="260" cy="60" rx="320" ry="200" fill="url(#glowA)"/>
+    <ellipse class="blobB" cx="980" cy="300" rx="340" ry="220" fill="url(#glowB)"/>
+
+    <!-- orbit motif on the right -->
+    <circle cx="1010" cy="160" r="92" fill="none" stroke="#f5a524" stroke-opacity="0.18" stroke-dasharray="4 8"/>
+    <circle cx="1010" cy="160" r="58" fill="none" stroke="#9b6bff" stroke-opacity="0.22"/>
+    <g class="orbit"><circle cx="1102" cy="160" r="7" fill="#f5a524"/></g>
+    <g class="orbit2"><circle cx="952" cy="160" r="5" fill="#b892ff"/></g>
+    <text x="1010" y="172" text-anchor="middle" class="mono" font-size="34" fill="#f5a524" fill-opacity="0.9">{ }</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="24" fill="none" stroke="#f5a524" stroke-opacity="0.25"/>
+
+  <g class="hello">
+    <text x="72" y="84" class="sans" font-size="24" fill="#c9c4d6">Hi, I'm</text>
+    <text x="160" y="86" class="wave" font-size="26">👋</text>
+  </g>
+
+  <text x="68" y="178" class="sans name-stroke" font-size="104" font-weight="800" letter-spacing="2" fill="none" stroke="url(#name)" stroke-width="2">Anshul</text>
+  <text x="68" y="178" class="sans name-fill" font-size="104" font-weight="800" letter-spacing="2" fill="url(#name)">Anshul</text>
+
+  <g class="mono" font-size="20" fill="#e8e3f0">
+    <text x="72" y="228"><tspan fill="#f5a524">&gt;</tspan> <tspan class="caret" fill="#f5a524">▍</tspan></text>
+    <text x="100" y="228" class="line l1">I build tools so I can stop doing things by hand.</text>
+    <text x="100" y="228" class="line l2">Telegram bots, CLIs and UI libraries. Mostly on purpose.</text>
+    <text x="100" y="228" class="line l3">Everything I ship is v0.2.0. Coincidence? Totally.</text>
+    <text x="100" y="228" class="line l4">Currently teaching AI agents to plan before they build.</text>
+  </g>
+
+  <g class="chips sans" font-size="15" font-weight="600">
+    <rect x="72" y="256" width="88" height="32" rx="16" fill="#f5a524" fill-opacity="0.12" stroke="#f5a524" stroke-opacity="0.5"/>
+    <text x="116" y="277" text-anchor="middle" fill="#ffd27a">Python</text>
+    <rect x="170" y="256" width="118" height="32" rx="16" fill="#f5a524" fill-opacity="0.12" stroke="#f5a524" stroke-opacity="0.5"/>
+    <text x="229" y="277" text-anchor="middle" fill="#ffd27a">TypeScript</text>
+    <rect x="298" y="256" width="84" height="32" rx="16" fill="#f5a524" fill-opacity="0.12" stroke="#f5a524" stroke-opacity="0.5"/>
+    <text x="340" y="277" text-anchor="middle" fill="#ffd27a">React</text>
+    <rect x="392" y="256" width="104" height="32" rx="16" fill="#9b6bff" fill-opacity="0.12" stroke="#9b6bff" stroke-opacity="0.5"/>
+    <text x="444" y="277" text-anchor="middle" fill="#d2bcff">Telegram</text>
+    <rect x="506" y="256" width="104" height="32" rx="16" fill="#9b6bff" fill-opacity="0.12" stroke="#9b6bff" stroke-opacity="0.5"/>
+    <text x="558" y="277" text-anchor="middle" fill="#d2bcff">AI agents</text>
+  </g>
+</svg>
