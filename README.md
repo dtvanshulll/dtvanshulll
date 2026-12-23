@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://t.me/dtvanshul"><img src="https://img.shields.io/badge/Telegram-say%20hi-0969da?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/dtvanshul"><img src="https://img.shields.io/badge/Telegram-say%20hi-25292e?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
 <picture>

@@ -2,16 +2,16 @@
   <title>Anshul</title>
   <defs>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4493f8"/>
-      <stop offset="1" stop-color="#ab7df8"/>
+      <stop offset="0" stop-color="#f0f6fc"/>
+      <stop offset="1" stop-color="#9198a1"/>
     </linearGradient>
     <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#4493f8" stop-opacity="0.3"/>
-      <stop offset="1" stop-color="#4493f8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#f0f6fc" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#f0f6fc" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ab7df8" stop-opacity="0.3"/>
-      <stop offset="1" stop-color="#ab7df8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#9198a1" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#9198a1" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#3d444db3" stroke-opacity="0.5"/>
@@ -52,11 +52,11 @@
     <rect width="1200" height="320" fill="url(#grid)"/>
     <ellipse class="blobA" cx="260" cy="60" rx="320" ry="200" fill="url(#glowA)"/>
     <ellipse class="blobB" cx="980" cy="300" rx="340" ry="220" fill="url(#glowB)"/>
-    <circle cx="1010" cy="160" r="92" fill="none" stroke="#388bfd66" stroke-dasharray="4 8"/>
-    <circle cx="1010" cy="160" r="58" fill="none" stroke="#ab7df866"/>
-    <g class="orbit"><circle cx="1102" cy="160" r="7" fill="#4493f8"/></g>
-    <g class="orbit2"><circle cx="952" cy="160" r="5" fill="#ab7df8"/></g>
-    <text x="1010" y="172" text-anchor="middle" class="mono" font-size="34" fill="#4493f8">{ }</text>
+    <circle cx="1010" cy="160" r="92" fill="none" stroke="#3d444d" stroke-dasharray="4 8"/>
+    <circle cx="1010" cy="160" r="58" fill="none" stroke="#3d444d"/>
+    <g class="orbit"><circle cx="1102" cy="160" r="7" fill="#f0f6fc"/></g>
+    <g class="orbit2"><circle cx="952" cy="160" r="5" fill="#9198a1"/></g>
+    <text x="1010" y="172" text-anchor="middle" class="mono" font-size="34" fill="#f0f6fc">{ }</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="319" rx="12" fill="none" stroke="#3d444d"/>
   <g class="hello">
@@ -66,11 +66,11 @@
   <text x="68" y="178" class="sans name-stroke" font-size="104" font-weight="800" letter-spacing="2" fill="none" stroke="url(#name)" stroke-width="2">Anshul</text>
   <text x="68" y="178" class="sans name-fill" font-size="104" font-weight="800" letter-spacing="2" fill="url(#name)">Anshul</text>
   <g class="mono" font-size="20" fill="#f0f6fc">
-    <text x="72" y="228" fill="#3fb950">&gt;</text>
+    <text x="72" y="228" fill="#f0f6fc">&gt;</text>
     <text x="100" y="228" class="line l1">I build tools so I can stop doing things by hand.</text>
     <text x="100" y="228" class="line l2">Curious about tech &amp; automation.</text>
     <text x="100" y="228" class="line l3">Trying new things, learning daily.</text>
     <text x="100" y="228" class="line l4">If it's boring and repeats, it gets a script.</text>
   </g>
-  <g class="chips sans" font-size="15" font-weight="600"><rect x="72" y="256" width="84" height="32" rx="16" fill="#388bfd1a" stroke="#388bfd66"/><text x="114" y="277" text-anchor="middle" fill="#4493f8">Python</text><rect x="166" y="256" width="120" height="32" rx="16" fill="#388bfd1a" stroke="#388bfd66"/><text x="226" y="277" text-anchor="middle" fill="#4493f8">TypeScript</text><rect x="296" y="256" width="75" height="32" rx="16" fill="#ab7df826" stroke="#ab7df866"/><text x="334" y="277" text-anchor="middle" fill="#ab7df8">React</text><rect x="381" y="256" width="102" height="32" rx="16" fill="#2ea04326" stroke="#2ea04366"/><text x="432" y="277" text-anchor="middle" fill="#3fb950">Telegram</text><rect x="493" y="256" width="120" height="32" rx="16" fill="#db6d281a" stroke="#db6d2866"/><text x="553" y="277" text-anchor="middle" fill="#db6d28">Automation</text></g>
+  <g class="chips sans" font-size="15" font-weight="600"><rect x="72" y="256" width="84" height="32" rx="16" fill="#656c7633" stroke="#3d444d"/><text x="114" y="277" text-anchor="middle" fill="#f0f6fc">Python</text><rect x="166" y="256" width="120" height="32" rx="16" fill="#656c7633" stroke="#3d444d"/><text x="226" y="277" text-anchor="middle" fill="#f0f6fc">TypeScript</text><rect x="296" y="256" width="75" height="32" rx="16" fill="#656c7633" stroke="#3d444d"/><text x="334" y="277" text-anchor="middle" fill="#9198a1">React</text><rect x="381" y="256" width="102" height="32" rx="16" fill="#656c7633" stroke="#3d444d"/><text x="432" y="277" text-anchor="middle" fill="#f0f6fc">Telegram</text><rect x="493" y="256" width="120" height="32" rx="16" fill="#656c7633" stroke="#3d444d"/><text x="553" y="277" text-anchor="middle" fill="#9198a1">Automation</text></g>
 </svg>
