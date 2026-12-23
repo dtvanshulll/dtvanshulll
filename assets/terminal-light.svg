@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Terminal: whoami anshul, bio, Telegram @dtvanshul.">
+  <title>whoami</title>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .c0 { animation: wipe0 0.36s steps(8) 0.60s forwards, gone 0.05s linear 0.96s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe0 { to { transform: scaleX(0); } }
+    .c1 { animation: wipe1 0.35s steps(6) 1.21s forwards, gone 0.05s linear 1.56s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe1 { to { transform: scaleX(0); } }
+    .c2 { animation: wipe2 0.58s steps(13) 2.26s forwards, gone 0.05s linear 2.84s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe2 { to { transform: scaleX(0); } }
+    .c3 { animation: wipe3 0.35s steps(6) 3.09s forwards, gone 0.05s linear 3.44s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe3 { to { transform: scaleX(0); } }
+    .c4 { animation: wipe4 0.35s steps(6) 4.14s forwards, gone 0.05s linear 4.49s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe4 { to { transform: scaleX(0); } }
+    .c5 { animation: wipe5 1.03s steps(23) 5.19s forwards, gone 0.05s linear 6.23s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe5 { to { transform: scaleX(0); } }
+    .c6 { animation: wipe6 0.35s steps(6) 6.48s forwards, gone 0.05s linear 6.83s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe6 { to { transform: scaleX(0); } }
+    .c7 { animation: wipe7 0.90s steps(20) 7.53s forwards, gone 0.05s linear 8.43s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe7 { to { transform: scaleX(0); } }
+    .c8 { animation: wipe8 0.35s steps(6) 8.68s forwards, gone 0.05s linear 9.03s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe8 { to { transform: scaleX(0); } }
+    .c9 { animation: wipe9 0.90s steps(20) 9.73s forwards, gone 0.05s linear 10.63s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe9 { to { transform: scaleX(0); } }
+    .c10 { animation: wipe10 0.35s steps(6) 10.88s forwards, gone 0.05s linear 11.23s forwards; transform-box: fill-box; transform-origin: right center; } @keyframes wipe10 { to { transform: scaleX(0); } }
+    @keyframes gone { to { opacity: 0; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      rect[class^="c"] { animation: none; display: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+  <defs><clipPath id="win"><rect width="1200" height="520" rx="12"/></clipPath></defs>
+  <g clip-path="url(#win)">
+    <rect width="1200" height="520" fill="#ffffff"/>
+    <rect width="1200" height="44" fill="#f6f8fa"/>
+    <rect y="43" width="1200" height="1" fill="#d1d9e0"/>
+    <circle cx="28" cy="22" r="7" fill="#818b98"/><circle cx="52" cy="22" r="7" fill="#818b98"/><circle cx="76" cy="22" r="7" fill="#818b98"/>
+    <text x="600" y="28" text-anchor="middle" class="mono" font-size="14" fill="#59636e">anshul@github: ~</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="519" rx="12" fill="none" stroke="#d1d9e0"/>
+  <g class="mono" font-size="18">
+    <g><text x="48" y="92" fill="#1f2328"><tspan fill="#1f2328">$</tspan> whoami</text><rect class="c0" x="44" y="72" width="99" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="124" fill="#59636e">anshul  (github: dtvanshulll)</text><rect class="c1" x="44" y="104" width="328" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="164" fill="#1f2328"><tspan fill="#1f2328">$</tspan> cat bio.txt</text><rect class="c2" x="44" y="144" width="154" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="196" fill="#59636e">curious about tech &amp; automation.</text><rect class="c3" x="44" y="176" width="361" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="224" fill="#59636e">trying new things, learning daily.</text><rect class="c4" x="44" y="204" width="383" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="264" fill="#1f2328"><tspan fill="#1f2328">$</tspan> echo $FAVOURITE_THING</text><rect class="c5" x="44" y="244" width="263" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="296" fill="#59636e">automating the boring stuff, then automating the automation.</text><rect class="c6" x="44" y="276" width="666" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="336" fill="#1f2328"><tspan fill="#1f2328">$</tspan> contact --telegram</text><rect class="c7" x="44" y="316" width="230" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="368" fill="#59636e">@dtvanshul  (yes, two fewer l&#x27;s than here)</text><rect class="c8" x="44" y="348" width="470" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="408" fill="#1f2328"><tspan fill="#1f2328">$</tspan> sudo stop-learning</text><rect class="c9" x="44" y="388" width="230" height="28" fill="#ffffff"/></g>
+    <g><text x="48" y="440" fill="#1f2328">sudo: permission denied. learning daily, remember?</text><rect class="c10" x="44" y="420" width="557" height="28" fill="#ffffff"/></g>
+    <text x="48" y="480" fill="#1f2328">$ <tspan class="cursor" fill="#1f2328">▍</tspan></text>
+  </g>
+</svg>
